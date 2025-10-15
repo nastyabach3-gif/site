@@ -30,9 +30,6 @@ let result;
 
             result = `Куб:${canFillCube ? 'Да' : 'Нет'}, Цилиндр:${canFillCylinder ? 'Да' : 'Нет'}, Обе:${canFillBoth ? 'Да' : 'Нет'}`;
             
-
-            //result += ` (Объемы: куб=${cubeVolume.toFixed(2)}, цил=${cylinderVolume.toFixed(2)})`;
-            
             check = true;
 
             document.getElementById("result").value = result;
@@ -44,4 +41,5 @@ let result;
             } else {
                 alert("Сначала выполните проверку")
             }
+
         }
